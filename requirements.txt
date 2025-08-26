@@ -1,0 +1,5 @@
+requests
+odoo-api
+shopify-api
+pandas
+python-dotenv
